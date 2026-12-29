@@ -1,0 +1,3 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/i2cm_vip_sim.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module i2cm_vip_sim
+WARNING: [VRFC 10-2649] an enum variable may only be assigned the same enum typed variable or one of its values [F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/i2cm_vip_sim.sv:22]

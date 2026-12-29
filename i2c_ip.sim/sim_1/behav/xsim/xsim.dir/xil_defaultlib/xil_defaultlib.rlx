@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+F:/KMA/TKHTN/i2c_ip/i2c_ip.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,uvm,,,,,,
+F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sim_1/new/i2cm_tb.sv,1798266614,systemVerilog,,,,i2cm_tb,,uvm,../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sources_1/new/bit_ctrl.sv,1798210835,systemVerilog,,F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sources_1/new/byte_ctrl.sv,,i2c_bit_ctrl,,uvm,../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sources_1/new/byte_ctrl.sv,1798210840,systemVerilog,,F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sources_1/new/clk_div.sv,,i2c_byte_ctrl,,uvm,../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sources_1/new/clk_div.sv,1798034853,systemVerilog,,F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sources_1/new/i2cm.sv,,clk_div,,uvm,../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sources_1/new/i2cm.sv,1798254147,systemVerilog,,F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sim_1/new/i2cm_tb.sv,,i2cm,,uvm,../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef,,,,,

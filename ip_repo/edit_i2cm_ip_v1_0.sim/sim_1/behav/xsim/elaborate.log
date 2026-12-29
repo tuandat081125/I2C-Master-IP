@@ -1,0 +1,33 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: F:/Program/Vivado/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot i2cm_vip_sim_behav xil_defaultlib.i2cm_vip_sim xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-2649] an enum variable may only be assigned the same enum typed variable or one of its values [F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/i2cm_vip_sim.sv:22]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xilinx_vip.axi_vip_pkg
+Compiling package xilinx_vip.xil_common_vip_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.vip_design_axi_vip_0_0_pkg
+Compiling module xilinx_vip.axi_vip_axi4pc(WDATA_WIDTH=32,RD...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if(C_AXI_PROTOCOL=2,C_AX...
+Compiling module xil_defaultlib.axi_vip_v1_1_22_top(C_AXI_PROTOC...
+Compiling module xil_defaultlib.vip_design_axi_vip_0_0
+Compiling module xil_defaultlib.clk_div
+Compiling module xil_defaultlib.i2c_bit_ctrl
+Compiling module xil_defaultlib.i2c_byte_ctrl
+Compiling module xil_defaultlib.i2cm
+Compiling module xil_defaultlib.i2cm_ip_slave_lite_v1_0_S_AXI_de...
+Compiling module xil_defaultlib.i2cm_ip
+Compiling module xil_defaultlib.vip_design_i2cm_ip_0_1
+Compiling module xil_defaultlib.vip_design
+Compiling module xil_defaultlib.vip_design_wrapper
+Compiling module xil_defaultlib.i2cm_vip_sim
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot i2cm_vip_sim_behav

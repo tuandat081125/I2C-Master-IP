@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+PASS addr W: 00
+PASS data0: 00
+PASS data1: 00
+PASS mem0: a5
+PASS mem1: 3c
+PASS addr R: 00
+PASS read0: a5
+PASS read1: 3c
+PASS bad addr: 01
+=== ALL PASS ===
+$finish called at time : 27100 ns : File "F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/sim_1/new/i2cm_tb.sv" Line 119

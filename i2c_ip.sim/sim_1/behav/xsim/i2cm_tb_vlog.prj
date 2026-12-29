@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" \
+"../../../../i2c_ip.srcs/sources_1/new/bit_ctrl.sv" \
+"../../../../i2c_ip.srcs/sources_1/new/byte_ctrl.sv" \
+"../../../../i2c_ip.srcs/sources_1/new/clk_div.sv" \
+"../../../../i2c_ip.srcs/sources_1/new/i2cm.sv" \
+"../../../../i2c_ip.srcs/sim_1/new/i2cm_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

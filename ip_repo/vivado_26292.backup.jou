@@ -1,0 +1,98 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Dec 28 16:08:45 2026
+# Process ID         : 26292
+# Current directory  : F:/KMA/TKHTN/i2c_ip/ip_repo
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent27244 F:\KMA\TKHTN\i2c_ip\ip_repo\edit_i2cm_ip_v1_0.xpr
+# Log file           : F:/KMA/TKHTN/i2c_ip/ip_repo/vivado.log
+# Journal file       : F:/KMA/TKHTN/i2c_ip/ip_repo\vivado.jou
+# Running On         : LAPTOP-3O671DBN
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16873 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28147 MB
+# Available Virtual  : 10267 MB
+#-----------------------------------------------------------
+start_gui
+open_project F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.xpr
+update_compile_order -fileset sources_1
+create_bd_design -srcset sim_1 "vip_design"
+update_compile_order -fileset sim_1
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_vip:1.1 axi_vip_0
+endgroup
+create_bd_cell -type module -reference i2cm_ip i2cm_ip_0
+set_property location {0.5 -92 7} [get_bd_cells axi_vip_0]
+set_property location {1.5 140 5} [get_bd_cells i2cm_ip_0]
+startgroup
+make_bd_pins_external  [get_bd_pins axi_vip_0/aclk]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins axi_vip_0/aresetn]
+endgroup
+connect_bd_net [get_bd_ports aclk_0] [get_bd_pins i2cm_ip_0/s_axi_aclk]
+connect_bd_net [get_bd_ports aresetn_0] [get_bd_pins i2cm_ip_0/s_axi_aresetn]
+startgroup
+set_property CONFIG.INTERFACE_MODE {MASTER} [get_bd_cells axi_vip_0]
+endgroup
+startgroup
+set_property CONFIG.PROTOCOL {AXI4LITE} [get_bd_cells axi_vip_0]
+endgroup
+connect_bd_intf_net [get_bd_intf_pins axi_vip_0/M_AXI] [get_bd_intf_pins i2cm_ip_0/s_axi]
+set_property location {0.5 -284 -58} [get_bd_cells axi_vip_0]
+set_property location {1.5 -83 -69} [get_bd_cells i2cm_ip_0]
+startgroup
+make_bd_pins_external  [get_bd_pins i2cm_ip_0/scl]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins i2cm_ip_0/sda]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins i2cm_ip_0/irq]
+endgroup
+delete_bd_objs [get_bd_nets Net1] [get_bd_nets i2cm_ip_0_irq] [get_bd_intf_nets axi_vip_0_M_AXI] [get_bd_nets Net] [get_bd_cells i2cm_ip_0]
+delete_bd_objs [get_bd_ports scl_0]
+delete_bd_objs [get_bd_ports sda_0]
+delete_bd_objs [get_bd_ports irq_0]
+create_bd_cell -type module -reference i2cm_ip i2cm_ip_0
+connect_bd_intf_net [get_bd_intf_pins axi_vip_0/M_AXI] [get_bd_intf_pins i2cm_ip_0/s_axi]
+connect_bd_net [get_bd_ports aclk_0] [get_bd_pins i2cm_ip_0/s_axi_aclk]
+connect_bd_net [get_bd_ports aresetn_0] [get_bd_pins i2cm_ip_0/s_axi_aresetn]
+startgroup
+make_bd_pins_external  [get_bd_pins i2cm_ip_0/scl]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins i2cm_ip_0/sda]
+endgroup
+startgroup
+make_bd_pins_external  [get_bd_pins i2cm_ip_0/irq]
+endgroup
+make_wrapper -files [get_files F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/bd/vip_design/vip_design.bd] -top
+add_files -fileset sim_1 -norecurse f:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.gen/sim_1/bd/vip_design/hdl/vip_design_wrapper.v
+update_compile_order -fileset sim_1
+file mkdir F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/i2cm_tb.sv w ]
+add_files -fileset sim_1 F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/i2cm_tb.sv
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/vip_i2cm_tb.sv w ]
+add_files -fileset sim_1 F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/vip_i2cm_tb.sv
+update_compile_order -fileset sim_1
+remove_files  -fileset sim_1 F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/vip_i2cm_tb.sv
+file delete -force F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/vip_i2cm_tb.sv
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/i2cm_vip_sim.sv w ]
+add_files -fileset sim_1 F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.srcs/sim_1/new/i2cm_vip_sim.sv
+update_compile_order -fileset sim_1
+assign_bd_address
+save_bd_design
+launch_simulation

@@ -1,0 +1,7 @@
+Running: xsim.dir/i2cm_vip_sim_behav/xsimk.exe -simmode gui -wdb i2cm_vip_sim_behav.wdb -simrunnum 0 -socket 50152
+Design successfully loaded
+Design Loading Memory Usage: 13052 KB (Peak: 13052 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 24012 KB (Peak: 24012 KB)
+Simulation CPU Usage: 952 ms
