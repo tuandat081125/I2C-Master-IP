@@ -11,7 +11,8 @@ module i2cm #(parameter int DIV = 125) (
   output logic [7:0]         dout,
   output logic               ack_err,
   inout  wire                scl,
-  inout  wire                sda
+  inout  wire                sda,
+  output wire [7:0]          dbg
 );
   logic     tick, div_en;
   logic     bit_valid, bit_tx, bit_ready, bit_done, bit_rx;
@@ -19,17 +20,27 @@ module i2cm #(parameter int DIV = 125) (
   logic     scl_oe, sda_oe;
   logic     scl_m, scl_in, sda_m, sda_in;
 
+  logic     scl_pad, sda_pad;
+
   // Synchronizer 2 FF
   always_ff @(posedge clk) begin
     if (!rst_n) {scl_in, scl_m, sda_in, sda_m} <= 4'b1111;
     else begin
-      scl_m <= scl;  scl_in <= scl_m;
-      sda_m <= sda;  sda_in <= sda_m;
+      scl_m <= scl_pad;  scl_in <= scl_m;
+      sda_m <= sda_pad;  sda_in <= sda_m;
     end
   end
 
-  assign scl = scl_oe ? 1'b0 : 1'bz;
-  assign sda = sda_oe ? 1'b0 : 1'bz;
+  IOBUF u_scl_buf (.IO(scl), .I(1'b0), .O(scl_pad), .T(~scl_oe));
+  IOBUF u_sda_buf (.IO(sda), .I(1'b0), .O(sda_pad), .T(~sda_oe));
+
+  // DEBUG: dem so tick cua lenh hien tai
+  logic [3:0] tick_cnt;
+  always_ff @(posedge clk) begin
+    if (!rst_n || (cmd_valid && cmd_ready)) tick_cnt <= '0;
+    else if (tick && tick_cnt != 4'hF)      tick_cnt <= tick_cnt + 1'b1;
+  end
+  assign dbg = {tick_cnt, sda_oe, scl_oe, sda_in, scl_in};
 
   clk_div #(.DIV(DIV)) u_div (.clk, .rst_n, .en(div_en), .tick);
 

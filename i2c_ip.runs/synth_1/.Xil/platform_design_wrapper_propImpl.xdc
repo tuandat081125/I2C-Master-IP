@@ -1,0 +1,5 @@
+set_property SRC_FILE_INFO {cfile:F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/constrs_1/new/pin.xdc rfile:../../../i2c_ip.srcs/constrs_1/new/pin.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:3 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN G13 IOSTANDARD LVCMOS33 } [get_ports { scl_0 }]
+set_property src_info {type:XDC file:1 line:5 export:INPUT save:INPUT read:READ} [current_design]
+set_property -dict { PACKAGE_PIN B11 IOSTANDARD LVCMOS33 } [get_ports { sda_0 }]

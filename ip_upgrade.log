@@ -1,0 +1,142 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 22:43:23 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'platform_design_i2cm_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of platform_design_i2cm_ip_0_0 (xilinx.com:user:i2cm_ip:1.0) from (Rev. 12) to (Rev. 13)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 17:57:20 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'platform_design_i2cm_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of platform_design_i2cm_ip_0_0 (xilinx.com:user:i2cm_ip:1.0) from (Rev. 11) to (Rev. 12)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 17:53:23 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'platform_design_i2cm_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the update of platform_design_i2cm_ip_0_0 (xilinx.com:user:i2cm_ip:1.0 (Rev. 11)) to current project options.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 17:44:00 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'platform_design_i2cm_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of platform_design_i2cm_ip_0_0 (xilinx.com:user:i2cm_ip:1.0) from (Rev. 10) to (Rev. 11)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 17:36:33 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'platform_design_i2cm_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the update of platform_design_i2cm_ip_0_0 (xilinx.com:user:i2cm_ip:1.0 (Rev. 10)) to current project options.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 17:05:34 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'platform_design_i2cm_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of platform_design_i2cm_ip_0_0 (xilinx.com:user:i2cm_ip:1.0) from (Rev. 8) to (Rev. 10)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Dec 29 15:57:13 2026
+| Host         : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'platform_design_i2cm_ip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of platform_design_i2cm_ip_0_0 (xilinx.com:user:i2cm_ip:1.0) from (Rev. 5) to (Rev. 8)
+

@@ -159,6 +159,7 @@
 	reg        done_s;
 	wire       cmd_ready, done, ack_err;
 	wire [7:0] dout;
+	wire [7:0] dbg;
 
 	// I/O Connections assignments
 	assign S_AXI_AWREADY	= axi_awready;
@@ -366,7 +367,7 @@
 	// Implement memory mapped register select and read logic generation
 	assign S_AXI_RDATA =
 	    (axi_araddr[ADDR_LSB+OPT_MEM_ADDR_BITS:ADDR_LSB] == 3'h0) ? slv_reg0 :
-	    (axi_araddr[ADDR_LSB+OPT_MEM_ADDR_BITS:ADDR_LSB] == 3'h1) ? {29'd0, ack_err, done_s, !cmd_ready} :
+	    (axi_araddr[ADDR_LSB+OPT_MEM_ADDR_BITS:ADDR_LSB] == 3'h1) ? {21'd0, dbg, ack_err, done_s, !cmd_ready} :
 	    (axi_araddr[ADDR_LSB+OPT_MEM_ADDR_BITS:ADDR_LSB] == 3'h2) ? slv_reg2 :
 	    (axi_araddr[ADDR_LSB+OPT_MEM_ADDR_BITS:ADDR_LSB] == 3'h3) ? {24'd0, dout} :
 	    32'd0;
@@ -388,7 +389,9 @@
 	  .cmd_valid(slv_reg0[0]), .cmd(slv_reg0[2:1]), .din(slv_reg2[7:0]),
 	  .ack_in(slv_reg0[3]),
 	  .cmd_ready(cmd_ready), .done(done), .dout(dout), .ack_err(ack_err),
-	  .scl(scl), .sda(sda));
+	  .scl(scl), .sda(sda), .dbg(dbg));
 	// User logic ends
 
 	endmodule
+
+

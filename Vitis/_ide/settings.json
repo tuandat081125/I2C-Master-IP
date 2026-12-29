@@ -1,0 +1,6 @@
+{
+  "vitis.build.application –PlatformBuildDependency": "always",
+  "vitis.software.repositories": [
+    "F:\\KMA\\TKHTN\\i2c_ip\\ip_repo\\i2cm_ip_1_0\\drivers\\i2cm_ip_v1_0"
+  ]
+}

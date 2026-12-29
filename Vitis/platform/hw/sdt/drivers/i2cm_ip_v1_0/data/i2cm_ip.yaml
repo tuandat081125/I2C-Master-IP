@@ -1,0 +1,12 @@
+%YAML 1.2
+---
+title: Driver for i2cm_ip
+type: driver
+
+properties:
+  compatible:
+    items:
+      - const: xlnx,i2cm-ip-1.0
+  reg:
+    description: Register map of i2cm_ip
+

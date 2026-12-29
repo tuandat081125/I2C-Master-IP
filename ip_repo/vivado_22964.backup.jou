@@ -1,0 +1,102 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Dec 29 15:42:24 2026
+# Process ID         : 22964
+# Current directory  : F:/KMA/TKHTN/i2c_ip/ip_repo
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent14836 F:\KMA\TKHTN\i2c_ip\ip_repo\edit_i2cm_ip_v1_0.xpr
+# Log file           : F:/KMA/TKHTN/i2c_ip/ip_repo/vivado.log
+# Journal file       : F:/KMA/TKHTN/i2c_ip/ip_repo\vivado.jou
+# Running On         : LAPTOP-3O671DBN
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450HX
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16873 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28147 MB
+# Available Virtual  : 11193 MB
+#-----------------------------------------------------------
+start_gui
+open_project F:/KMA/TKHTN/i2c_ip/ip_repo/edit_i2cm_ip_v1_0.xpr
+update_compile_order -fileset sources_1
+ipx::open_ipxact_file {F:\KMA\TKHTN\i2c_ip\ip_repo\i2cm_ip_1_0\component.xml}
+set_property ipi_drc {ignore_freq_hz false} [ipx::current_core]
+set_property sdx_kernel true [ipx::current_core]
+set_property sdx_kernel_type rtl [ipx::current_core]
+set_property vitis_drc {ctrl_protocol ap_ctrl_hs} [ipx::current_core]
+set_property sdx_kernel false [ipx::current_core]
+set_property sdx_kernel_type {} [ipx::current_core]
+set_property vitis_drc {} [ipx::current_core]
+set_property ipi_drc {} [ipx::current_core]
+set core [ipx::current_core]
+set fg [ipx::get_file_groups xilinx_softwaredriver -of_objects $core]
+ipx::add_file drivers/i2cm_ip_v1_0/data/i2cm_ip.yaml $fg
+ipx::add_file drivers/i2cm_ip_v1_0/src/CMakeLists.txt $fg
+set_property core_revision [expr {[get_property core_revision $core] + 1}] $core
+ipx::update_checksums $core
+ipx::save_core $core
+join [ipx::get_files -of_objects $fg] \n
+set_property core_revision 7 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path f:/KMA/TKHTN/i2c_ip/ip_repo/i2cm_ip_1_0
+set_property core_revision 8 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path f:/KMA/TKHTN/i2c_ip/ip_repo/i2cm_ip_1_0
+set_property core_revision 9 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path f:/KMA/TKHTN/i2c_ip/ip_repo/i2cm_ip_1_0
+ipx::merge_project_changes files [ipx::current_core]
+ipx::merge_project_changes hdl_parameters [ipx::current_core]
+set_property core_revision 10 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path f:/KMA/TKHTN/i2c_ip/ip_repo/i2cm_ip_1_0
+report_ip_status -name ip_status 
+ipx::update_checksums [ipx::current_core]
+ipx::save_core [ipx::current_core]
+ipx::merge_project_changes files [ipx::current_core]
+ipx::merge_project_changes hdl_parameters [ipx::current_core]
+ipx::add_user_parameter DIV [ipx::current_core]
+set_property value_resolve_type user [ipx::get_user_parameters DIV -of_objects [ipx::current_core]]
+ipgui::add_param -name {DIV} -component [ipx::current_core]
+set_property display_name {DIV} [ipgui::get_guiparamspec -name "DIV" -component [ipx::current_core] ]
+set_property tooltip {DDIV} [ipgui::get_guiparamspec -name "DIV" -component [ipx::current_core] ]
+set_property widget {textEdit} [ipgui::get_guiparamspec -name "DIV" -component [ipx::current_core] ]
+ipx::remove_user_parameter DIV [ipx::current_core]
+set_property core_revision 11 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path f:/KMA/TKHTN/i2c_ip/ip_repo/i2cm_ip_1_0
+update_ip_catalog -rebuild
+config_ip_cache -clear_output_repo
+upgrade_ip [get_ips *i2cm_ip*]
+reset_target all [get_files platform_design.bd]
+generate_target all [get_files platform_design.bd]
+reset_runs [get_runs *synth*]
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+reset_run synth_1
+set_property core_revision 12 [ipx::current_core]
+ipx::create_xgui_files [ipx::current_core]
+ipx::update_checksums [ipx::current_core]
+ipx::check_integrity [ipx::current_core]
+ipx::save_core [ipx::current_core]
+update_ip_catalog -rebuild -repo_path f:/KMA/TKHTN/i2c_ip/ip_repo/i2cm_ip_1_0
