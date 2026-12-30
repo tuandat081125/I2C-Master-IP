@@ -2,7 +2,7 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-// Date        : Tue Dec 29 22:44:26 2026
+// Date        : Tue Dec 29 23:28:42 2026
 // Host        : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode synth_stub
 //               f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/ip/platform_design_i2cm_ip_0_0/platform_design_i2cm_ip_0_0_stub.v
@@ -14,7 +14,7 @@
 // This empty module with port declaration file causes synthesis tools to infer a black box for IP.
 // The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
 // Please paste the declaration into a Verilog source file or add the file as an additional source.
-(* CHECK_LICENSE_TYPE = "platform_design_i2cm_ip_0_0,i2cm_ip,{}" *) (* CORE_GENERATION_INFO = "platform_design_i2cm_ip_0_0,i2cm_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=i2cm_ip,x_ipVersion=1.0,x_ipCoreRevision=13,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=5,DIV=250}" *) (* DowngradeIPIdentifiedWarnings = "yes" *) 
+(* CHECK_LICENSE_TYPE = "platform_design_i2cm_ip_0_0,i2cm_ip,{}" *) (* CORE_GENERATION_INFO = "platform_design_i2cm_ip_0_0,i2cm_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=i2cm_ip,x_ipVersion=1.0,x_ipCoreRevision=14,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=5,DIV=250}" *) (* DowngradeIPIdentifiedWarnings = "yes" *) 
 (* X_CORE_INFO = "i2cm_ip,Vivado 2025.2" *) 
 module platform_design_i2cm_ip_0_0(scl, sda, irq, s_axi_aclk, s_axi_aresetn, 
   s_axi_awaddr, s_axi_awprot, s_axi_awvalid, s_axi_awready, s_axi_wdata, s_axi_wstrb, 

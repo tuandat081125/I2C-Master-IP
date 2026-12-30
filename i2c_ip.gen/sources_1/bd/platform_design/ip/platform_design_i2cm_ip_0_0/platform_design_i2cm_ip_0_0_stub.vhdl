@@ -2,7 +2,7 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Tue Dec 29 22:44:26 2026
+-- Date        : Tue Dec 29 23:28:42 2026
 -- Host        : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode synth_stub
 --               f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/ip/platform_design_i2cm_ip_0_0/platform_design_i2cm_ip_0_0_stub.vhdl
@@ -44,7 +44,7 @@ entity platform_design_i2cm_ip_0_0 is
   attribute CHECK_LICENSE_TYPE : string;
   attribute CHECK_LICENSE_TYPE of platform_design_i2cm_ip_0_0 : entity is "platform_design_i2cm_ip_0_0,i2cm_ip,{}";
   attribute CORE_GENERATION_INFO : string;
-  attribute CORE_GENERATION_INFO of platform_design_i2cm_ip_0_0 : entity is "platform_design_i2cm_ip_0_0,i2cm_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=i2cm_ip,x_ipVersion=1.0,x_ipCoreRevision=13,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=5,DIV=250}";
+  attribute CORE_GENERATION_INFO of platform_design_i2cm_ip_0_0 : entity is "platform_design_i2cm_ip_0_0,i2cm_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=i2cm_ip,x_ipVersion=1.0,x_ipCoreRevision=14,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=5,DIV=250}";
   attribute DowngradeIPIdentifiedWarnings : string;
   attribute DowngradeIPIdentifiedWarnings of platform_design_i2cm_ip_0_0 : entity is "yes";
 end platform_design_i2cm_ip_0_0;

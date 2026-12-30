@@ -10,3 +10,6 @@ properties:
   reg:
     description: Register map of i2cm_ip
 
+required:
+  - compatible
+  - reg

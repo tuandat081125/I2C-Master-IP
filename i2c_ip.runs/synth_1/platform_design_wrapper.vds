@@ -3,8 +3,8 @@
 # SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Tue Dec 29 22:46:01 2026
-# Process ID         : 8152
+# Start of session at: Tue Dec 29 23:30:29 2026
+# Process ID         : 19436
 # Current directory  : F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1
 # Command line       : vivado.exe -log platform_design_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source platform_design_wrapper.tcl
 # Log file           : F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/platform_design_wrapper.vds
@@ -19,14 +19,12 @@
 # Host memory        : 16873 MB
 # Swap memory        : 11811 MB
 # Total Virtual      : 28684 MB
-# Available Virtual  : 11048 MB
+# Available Virtual  : 10194 MB
 #-----------------------------------------------------------
 source platform_design_wrapper.tcl -notrace
-create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 569.711 ; gain = 257.281
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1700] Loaded user IP repository 'f:/KMA/TKHTN/i2c_ip/ip_repo/i2cm_ip_1_0'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'F:/Program/Vivado/2025.2/Vivado/data/ip'.
-add_files: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 613.184 ; gain = 39.504
 Command: read_checkpoint -auto_incremental -incremental F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/utils_1/imports/synth_1/platform_design_wrapper.dcp
 INFO: [Vivado 12-5825] Read reference checkpoint from F:/KMA/TKHTN/i2c_ip/i2c_ip.srcs/utils_1/imports/synth_1/platform_design_wrapper.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
@@ -39,58 +37,58 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 25280
+INFO: [Synth 8-7075] Helper process launched with PID 26252
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1363.992 ; gain = 540.535
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1356.637 ; gain = 542.523
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-638] synthesizing module 'platform_design_wrapper' [F:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/hdl/platform_design_wrapper.vhd:26]
 INFO: [Synth 8-3491] module 'platform_design' declared at 'f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:531' bound to instance 'platform_design_i' of component 'platform_design' [F:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/hdl/platform_design_wrapper.vhd:38]
 INFO: [Synth 8-638] synthesizing module 'platform_design' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:546]
-INFO: [Synth 8-3491] module 'platform_design_axi_timer_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_axi_timer_0_0_stub.vhdl:6' bound to instance 'axi_timer_0' of component 'platform_design_axi_timer_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1009]
-INFO: [Synth 8-638] synthesizing module 'platform_design_axi_timer_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_axi_timer_0_0_stub.vhdl:44]
-INFO: [Synth 8-3491] module 'platform_design_axi_uartlite_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_axi_uartlite_0_0_stub.vhdl:6' bound to instance 'axi_uartlite_0' of component 'platform_design_axi_uartlite_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1038]
-INFO: [Synth 8-638] synthesizing module 'platform_design_axi_uartlite_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_axi_uartlite_0_0_stub.vhdl:40]
-INFO: [Synth 8-3491] module 'platform_design_clk_wiz_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_clk_wiz_0_0_stub.vhdl:6' bound to instance 'clk_wiz_0' of component 'platform_design_clk_wiz_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1063]
-INFO: [Synth 8-638] synthesizing module 'platform_design_clk_wiz_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_clk_wiz_0_0_stub.vhdl:18]
-INFO: [Synth 8-3491] module 'platform_design_i2cm_ip_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_i2cm_ip_0_0_stub.vhdl:6' bound to instance 'i2cm_ip_0' of component 'platform_design_i2cm_ip_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1070]
-INFO: [Synth 8-638] synthesizing module 'platform_design_i2cm_ip_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_i2cm_ip_0_0_stub.vhdl:42]
-INFO: [Synth 8-3491] module 'platform_design_mdm_1_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'platform_design_mdm_1_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1097]
-INFO: [Synth 8-638] synthesizing module 'platform_design_mdm_1_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_mdm_1_0_stub.vhdl:28]
-INFO: [Synth 8-3491] module 'platform_design_microblaze_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_0_stub.vhdl:6' bound to instance 'microblaze_0' of component 'platform_design_microblaze_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1110]
-INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_0_stub.vhdl:70]
-INFO: [Synth 8-3491] module 'platform_design_microblaze_0_axi_intc_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_intc_0_stub.vhdl:6' bound to instance 'microblaze_0_axi_intc' of component 'platform_design_microblaze_0_axi_intc_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1196]
-INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_axi_intc_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_intc_0_stub.vhdl:43]
-INFO: [Synth 8-3491] module 'platform_design_microblaze_0_axi_periph_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_periph_0_stub.vhdl:6' bound to instance 'microblaze_0_axi_periph' of component 'platform_design_microblaze_0_axi_periph_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1225]
-INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_axi_periph_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_periph_0_stub.vhdl:115]
+INFO: [Synth 8-3491] module 'platform_design_axi_timer_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_axi_timer_0_0_stub.vhdl:6' bound to instance 'axi_timer_0' of component 'platform_design_axi_timer_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1009]
+INFO: [Synth 8-638] synthesizing module 'platform_design_axi_timer_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_axi_timer_0_0_stub.vhdl:44]
+INFO: [Synth 8-3491] module 'platform_design_axi_uartlite_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_axi_uartlite_0_0_stub.vhdl:6' bound to instance 'axi_uartlite_0' of component 'platform_design_axi_uartlite_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1038]
+INFO: [Synth 8-638] synthesizing module 'platform_design_axi_uartlite_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_axi_uartlite_0_0_stub.vhdl:40]
+INFO: [Synth 8-3491] module 'platform_design_clk_wiz_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_clk_wiz_0_0_stub.vhdl:6' bound to instance 'clk_wiz_0' of component 'platform_design_clk_wiz_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1063]
+INFO: [Synth 8-638] synthesizing module 'platform_design_clk_wiz_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_clk_wiz_0_0_stub.vhdl:18]
+INFO: [Synth 8-3491] module 'platform_design_i2cm_ip_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_i2cm_ip_0_0_stub.vhdl:6' bound to instance 'i2cm_ip_0' of component 'platform_design_i2cm_ip_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1070]
+INFO: [Synth 8-638] synthesizing module 'platform_design_i2cm_ip_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_i2cm_ip_0_0_stub.vhdl:42]
+INFO: [Synth 8-3491] module 'platform_design_mdm_1_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'platform_design_mdm_1_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1097]
+INFO: [Synth 8-638] synthesizing module 'platform_design_mdm_1_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_mdm_1_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'platform_design_microblaze_0_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_0_stub.vhdl:6' bound to instance 'microblaze_0' of component 'platform_design_microblaze_0_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1110]
+INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_0_stub.vhdl:70]
+INFO: [Synth 8-3491] module 'platform_design_microblaze_0_axi_intc_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_intc_0_stub.vhdl:6' bound to instance 'microblaze_0_axi_intc' of component 'platform_design_microblaze_0_axi_intc_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1196]
+INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_axi_intc_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_intc_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'platform_design_microblaze_0_axi_periph_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_periph_0_stub.vhdl:6' bound to instance 'microblaze_0_axi_periph' of component 'platform_design_microblaze_0_axi_periph_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1225]
+INFO: [Synth 8-638] synthesizing module 'platform_design_microblaze_0_axi_periph_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_microblaze_0_axi_periph_0_stub.vhdl:115]
 INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_1OHYUXV' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:41]
-INFO: [Synth 8-3491] module 'platform_design_dlmb_bram_if_cntlr_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'platform_design_dlmb_bram_if_cntlr_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:213]
-INFO: [Synth 8-638] synthesizing module 'platform_design_dlmb_bram_if_cntlr_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_dlmb_bram_if_cntlr_0_stub.vhdl:38]
-INFO: [Synth 8-3491] module 'platform_design_dlmb_v10_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'platform_design_dlmb_v10_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:267]
-INFO: [Synth 8-638] synthesizing module 'platform_design_dlmb_v10_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_dlmb_v10_0_stub.vhdl:43]
-INFO: [Synth 8-3491] module 'platform_design_ilmb_bram_if_cntlr_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'platform_design_ilmb_bram_if_cntlr_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:295]
-INFO: [Synth 8-638] synthesizing module 'platform_design_ilmb_bram_if_cntlr_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_ilmb_bram_if_cntlr_0_stub.vhdl:38]
-INFO: [Synth 8-3491] module 'platform_design_ilmb_v10_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'platform_design_ilmb_v10_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:349]
-INFO: [Synth 8-638] synthesizing module 'platform_design_ilmb_v10_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_ilmb_v10_0_stub.vhdl:43]
-INFO: [Synth 8-3491] module 'platform_design_lmb_bram_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'platform_design_lmb_bram_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:377]
-INFO: [Synth 8-638] synthesizing module 'platform_design_lmb_bram_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_lmb_bram_0_stub.vhdl:34]
+INFO: [Synth 8-3491] module 'platform_design_dlmb_bram_if_cntlr_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'platform_design_dlmb_bram_if_cntlr_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:213]
+INFO: [Synth 8-638] synthesizing module 'platform_design_dlmb_bram_if_cntlr_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_dlmb_bram_if_cntlr_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'platform_design_dlmb_v10_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'platform_design_dlmb_v10_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:267]
+INFO: [Synth 8-638] synthesizing module 'platform_design_dlmb_v10_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_dlmb_v10_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'platform_design_ilmb_bram_if_cntlr_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'platform_design_ilmb_bram_if_cntlr_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:295]
+INFO: [Synth 8-638] synthesizing module 'platform_design_ilmb_bram_if_cntlr_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_ilmb_bram_if_cntlr_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'platform_design_ilmb_v10_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'platform_design_ilmb_v10_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:349]
+INFO: [Synth 8-638] synthesizing module 'platform_design_ilmb_v10_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_ilmb_v10_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'platform_design_lmb_bram_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'platform_design_lmb_bram_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:377]
+INFO: [Synth 8-638] synthesizing module 'platform_design_lmb_bram_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_lmb_bram_0_stub.vhdl:34]
 INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_1OHYUXV' (0#1) [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:41]
-INFO: [Synth 8-3491] module 'platform_design_rst_clk_wiz_0_100M_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_rst_clk_wiz_0_100M_0_stub.vhdl:6' bound to instance 'rst_clk_wiz_0_100M' of component 'platform_design_rst_clk_wiz_0_100M_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1350]
-INFO: [Synth 8-638] synthesizing module 'platform_design_rst_clk_wiz_0_100M_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-8152-LAPTOP-3O671DBN/realtime/platform_design_rst_clk_wiz_0_100M_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'platform_design_rst_clk_wiz_0_100M_0' declared at 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_rst_clk_wiz_0_100M_0_stub.vhdl:6' bound to instance 'rst_clk_wiz_0_100M' of component 'platform_design_rst_clk_wiz_0_100M_0' [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:1350]
+INFO: [Synth 8-638] synthesizing module 'platform_design_rst_clk_wiz_0_100M_0' [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/.Xil/Vivado-19436-LAPTOP-3O671DBN/realtime/platform_design_rst_clk_wiz_0_100M_0_stub.vhdl:28]
 INFO: [Synth 8-256] done synthesizing module 'platform_design' (0#1) [f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/synth/platform_design.vhd:546]
 INFO: [Synth 8-256] done synthesizing module 'platform_design_wrapper' (0#1) [F:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/hdl/platform_design_wrapper.vhd:26]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1493.906 ; gain = 670.449
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1485.605 ; gain = 671.492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1493.906 ; gain = 670.449
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1485.605 ; gain = 671.492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1493.906 ; gain = 670.449
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1485.605 ; gain = 671.492
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1493.906 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1485.605 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -131,32 +129,32 @@ Parsing XDC File [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/dont_touch.xdc]
 Finished Parsing XDC File [F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1493.906 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1485.605 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 1493.906 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1485.605 ; gain = 0.000
 WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'platform_design_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1493.906 ; gain = 670.449
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1485.605 ; gain = 671.492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35ticsg324-1L
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1493.906 ; gain = 670.449
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1485.605 ; gain = 671.492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1493.906 ; gain = 670.449
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1485.605 ; gain = 671.492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1493.906 ; gain = 670.449
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1485.605 ; gain = 671.492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -178,25 +176,25 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1500.016 ; gain = 676.559
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1492.879 ; gain = 678.766
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 1666.395 ; gain = 842.938
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1649.430 ; gain = 835.316
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 1666.895 ; gain = 843.438
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1649.934 ; gain = 835.820
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:33 ; elapsed = 00:00:35 . Memory (MB): peak = 1677.445 ; gain = 853.988
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1660.492 ; gain = 846.379
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -214,37 +212,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -292,16 +290,16 @@ Report Cell Usage:
 |16    |OBUF                                           |     1|
 +------+-----------------------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:39 . Memory (MB): peak = 1925.531 ; gain = 1102.074
-Synthesis Optimization Complete : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 1925.531 ; gain = 1102.074
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:20 . Memory (MB): peak = 1909.047 ; gain = 1094.934
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1909.047 ; gain = 1094.934
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1934.703 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1918.164 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1938.383 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1921.867 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
@@ -309,8 +307,8 @@ Synth Design complete | Checksum: 2002fcc
 INFO: [Common 17-83] Releasing license: Synthesis
 57 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:43 ; elapsed = 00:00:51 . Memory (MB): peak = 1938.383 ; gain = 1304.895
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1938.383 ; gain = 0.000
+synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1921.867 ; gain = 1290.363
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1921.867 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'F:/KMA/TKHTN/i2c_ip/i2c_ip.runs/synth_1/platform_design_wrapper.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file platform_design_wrapper_utilization_synth.rpt -pb platform_design_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Tue Dec 29 22:47:09 2026...
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 29 23:31:08 2026...

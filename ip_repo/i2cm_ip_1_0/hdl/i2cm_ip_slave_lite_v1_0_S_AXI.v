@@ -45,7 +45,7 @@
 	module i2cm_ip_slave_lite_v1_0_S_AXI #
 	(
 		// Users to add parameters here
-		parameter integer DIV = 125,
+		parameter integer DIV = 250,
 		// User parameters ends
 		// Do not modify the parameters beyond this line
 

@@ -225,7 +225,7 @@
       },
       "i2cm_ip_0": {
         "vlnv": "xilinx.com:user:i2cm_ip:1.0",
-        "ip_revision": "13",
+        "ip_revision": "14",
         "xci_name": "platform_design_i2cm_ip_0_0",
         "xci_path": "ip\\platform_design_i2cm_ip_0_0\\platform_design_i2cm_ip_0_0.xci",
         "inst_hier_path": "i2cm_ip_0",

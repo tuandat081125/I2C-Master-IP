@@ -31,8 +31,15 @@
 
 #define XPAR_XI2CM_IP_NUM_INSTANCES 1
 
+/* Definitions for peripheral I2CM_IP_0 */
+#define XPAR_I2CM_IP_0_COMPATIBLE "xlnx,i2cm-ip-1.0"
+#define XPAR_I2CM_IP_0_BASEADDR 0x44a00000
+#define XPAR_I2CM_IP_0_HIGHADDR 0x44a0ffff
 
 /* Canonical definitions for peripheral I2CM_IP_0 */
+#define XPAR_XI2CM_IP_0_BASEADDR 0x44a00000
+#define XPAR_XI2CM_IP_0_HIGHADDR 0x44a0ffff
+#define XPAR_XI2CM_IP_0_COMPATIBLE "xlnx,i2cm-ip-1.0"
 
 #define XPAR_XINTC_NUM_INSTANCES 1
 

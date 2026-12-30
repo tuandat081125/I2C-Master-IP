@@ -75,16 +75,16 @@ vcom -work xil_defaultlib -93  -incr \
 "../../../bd/platform_design/ip/platform_design_axi_uartlite_0_0/sim/platform_design_axi_uartlite_0_0.vhd" \
 
 vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/a415" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/f0b6/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/00fe/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/ec67/hdl" "+incdir+../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l xil_defaultlib -l axi_lite_ipif_v3_0_4 -l axi_uartlite_v2_0_39 -l axi_timer_v2_0_37 -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_intc_v4_1_22 -l mdm_v3_2_29 \
-"../../../bd/platform_design/ipshared/eeef/hdl/i2cm_ip_slave_lite_v1_0_S_AXI.v" \
+"../../../bd/platform_design/ipshared/5ddd/hdl/i2cm_ip_slave_lite_v1_0_S_AXI.v" \
 
 vlog -work xil_defaultlib  -incr "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/a415" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/f0b6/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/00fe/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/ec67/hdl" "+incdir+../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l xil_defaultlib -l axi_lite_ipif_v3_0_4 -l axi_uartlite_v2_0_39 -l axi_timer_v2_0_37 -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_intc_v4_1_22 -l mdm_v3_2_29 \
-"../../../bd/platform_design/ipshared/eeef/src/bit_ctrl.sv" \
-"../../../bd/platform_design/ipshared/eeef/src/byte_ctrl.sv" \
-"../../../bd/platform_design/ipshared/eeef/src/clk_div.sv" \
-"../../../bd/platform_design/ipshared/eeef/src/i2cm.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/bit_ctrl.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/byte_ctrl.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/clk_div.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/i2cm.sv" \
 
 vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/a415" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/f0b6/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/00fe/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/ec67/hdl" "+incdir+../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" -l xilinx_vip -l xpm -l microblaze_v11_0_16 -l xil_defaultlib -l axi_lite_ipif_v3_0_4 -l axi_uartlite_v2_0_39 -l axi_timer_v2_0_37 -l lmb_v10_v3_0_16 -l lmb_bram_if_cntlr_v4_0_27 -l blk_mem_gen_v8_4_12 -l proc_sys_reset_v5_0_17 -l smartconnect_v1_0 -l axi_infrastructure_v1_1_0 -l axi_register_slice_v2_1_36 -l axi_vip_v1_1_22 -l axi_intc_v4_1_22 -l mdm_v3_2_29 \
-"../../../bd/platform_design/ipshared/eeef/hdl/i2cm_ip.v" \
+"../../../bd/platform_design/ipshared/5ddd/hdl/i2cm_ip.v" \
 "../../../bd/platform_design/ip/platform_design_i2cm_ip_0_0/sim/platform_design_i2cm_ip_0_0.v" \
 
 vcom -work axi_timer_v2_0_37 -93  -incr \

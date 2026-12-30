@@ -1,5 +1,5 @@
 `timescale 1ns / 1ps
-module i2cm #(parameter int DIV = 125) (
+module i2cm #(parameter int DIV = 250) (
   input  logic               clk,
   input  logic               rst_n,
   input  logic               cmd_valid,

@@ -72,16 +72,16 @@ vcom -work xil_defaultlib  -93  \
 "../../../bd/platform_design/ip/platform_design_axi_uartlite_0_0/sim/platform_design_axi_uartlite_0_0.vhd" \
 
 vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/a415" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/f0b6/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/00fe/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/ec67/hdl" "+incdir+../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
-"../../../bd/platform_design/ipshared/eeef/hdl/i2cm_ip_slave_lite_v1_0_S_AXI.v" \
+"../../../bd/platform_design/ipshared/5ddd/hdl/i2cm_ip_slave_lite_v1_0_S_AXI.v" \
 
 vlog -work xil_defaultlib  -incr -mfcu  -sv -L smartconnect_v1_0 -L axi_vip_v1_1_22 -L xilinx_vip "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/a415" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/f0b6/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/00fe/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/ec67/hdl" "+incdir+../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
-"../../../bd/platform_design/ipshared/eeef/src/bit_ctrl.sv" \
-"../../../bd/platform_design/ipshared/eeef/src/byte_ctrl.sv" \
-"../../../bd/platform_design/ipshared/eeef/src/clk_div.sv" \
-"../../../bd/platform_design/ipshared/eeef/src/i2cm.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/bit_ctrl.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/byte_ctrl.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/clk_div.sv" \
+"../../../bd/platform_design/ipshared/5ddd/src/i2cm.sv" \
 
 vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/a415" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/f0b6/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/00fe/hdl/verilog" "+incdir+../../../../i2c_ip.gen/sources_1/bd/platform_design/ipshared/ec67/hdl" "+incdir+../../../../../../../Program/Vivado/2025.2/Vivado/data/rsb/busdef" "+incdir+F:/Program/Vivado/2025.2/Vivado/data/xilinx_vip/include" \
-"../../../bd/platform_design/ipshared/eeef/hdl/i2cm_ip.v" \
+"../../../bd/platform_design/ipshared/5ddd/hdl/i2cm_ip.v" \
 "../../../bd/platform_design/ip/platform_design_i2cm_ip_0_0/sim/platform_design_i2cm_ip_0_0.v" \
 
 vcom -work axi_timer_v2_0_37  -93  \

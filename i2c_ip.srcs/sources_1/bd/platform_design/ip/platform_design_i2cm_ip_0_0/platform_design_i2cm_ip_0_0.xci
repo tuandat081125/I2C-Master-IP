@@ -4,7 +4,7 @@
     "xci_name": "platform_design_i2cm_ip_0_0",
     "cell_name": "i2cm_ip_0",
     "component_reference": "xilinx.com:user:i2cm_ip:1.0",
-    "ip_revision": "13",
+    "ip_revision": "14",
     "gen_directory": "../../../../../../i2c_ip.gen/sources_1/bd/platform_design/ip/platform_design_i2cm_ip_0_0",
     "parameters": {
       "component_parameters": {
@@ -34,7 +34,7 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
-        "IPREVISION": [ { "value": "13" } ],
+        "IPREVISION": [ { "value": "14" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "../../../../../../i2c_ip.gen/sources_1/bd/platform_design/ip/platform_design_i2cm_ip_0_0" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
@@ -193,5 +193,5 @@
       }
     }
   },
-  "checksum": "b8bba132"
+  "checksum": "953b700a"
 }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="platform_design_i2cm_ip_0_0_synth_1" LaunchPart="xc7a35ticsg324-1L" LaunchTime="1798559030">
+<GenRun Id="platform_design_i2cm_ip_0_0_synth_1" LaunchPart="xc7a35ticsg324-1L" LaunchTime="1798561688">
   <File Type="PA-TCL" Name="platform_design_i2cm_ip_0_0.tcl"/>
   <File Type="RDS-PROPCONSTRS" Name="platform_design_i2cm_ip_0_0_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="platform_design_i2cm_ip_0_0_reports.tcl"/>

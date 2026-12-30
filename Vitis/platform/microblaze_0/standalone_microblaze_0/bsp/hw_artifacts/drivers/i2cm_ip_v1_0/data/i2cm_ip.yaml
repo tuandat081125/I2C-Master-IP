@@ -9,3 +9,7 @@ properties:
       - const: xlnx,i2cm-ip-1.0
   reg:
     description: Register map of i2cm_ip
+
+required:
+  - compatible
+  - reg

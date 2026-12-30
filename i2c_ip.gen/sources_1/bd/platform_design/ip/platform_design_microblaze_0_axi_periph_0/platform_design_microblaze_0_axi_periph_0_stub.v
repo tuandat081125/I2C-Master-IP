@@ -2,7 +2,7 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-// Date        : Tue Dec 29 22:45:10 2026
+// Date        : Tue Dec 29 23:30:25 2026
 // Host        : LAPTOP-3O671DBN running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode synth_stub
 //               f:/KMA/TKHTN/i2c_ip/i2c_ip.gen/sources_1/bd/platform_design/ip/platform_design_microblaze_0_axi_periph_0/platform_design_microblaze_0_axi_periph_0_stub.v

@@ -48,11 +48,11 @@
 
 
 // IP VLNV: xilinx.com:user:i2cm_ip:1.0
-// IP Revision: 13
+// IP Revision: 14
 
 (* X_CORE_INFO = "i2cm_ip,Vivado 2025.2" *)
 (* CHECK_LICENSE_TYPE = "platform_design_i2cm_ip_0_0,i2cm_ip,{}" *)
-(* CORE_GENERATION_INFO = "platform_design_i2cm_ip_0_0,i2cm_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=i2cm_ip,x_ipVersion=1.0,x_ipCoreRevision=13,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=5,DIV=250}" *)
+(* CORE_GENERATION_INFO = "platform_design_i2cm_ip_0_0,i2cm_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=i2cm_ip,x_ipVersion=1.0,x_ipCoreRevision=14,x_ipLanguage=VHDL,x_ipSimLanguage=MIXED,C_S_AXI_DATA_WIDTH=32,C_S_AXI_ADDR_WIDTH=5,DIV=250}" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module platform_design_i2cm_ip_0_0 (
   scl,
